@@ -110,7 +110,7 @@ finetune:
     - "huggingface: google/gemma-4-12B-it"
   eval_command: "python competition/run_c_judge.py --side stock --seed 42 && python competition/run_c_judge.py --side tuned --seed 42"
   eval_data: "EleutherAI/hendrycks_math test split (7 subject configs), first 500 of a seed-123 shuffle, pre-committed before training; no overlap with the MATH train split used for data generation"
-  post: "https://x.com/M_LeninistSco1/status/2132062121315664323"
+  post: "https://x.com/M_LeninistSco1/status/2132239500369973614"
 
 # ------------------------------------------------------------------------------------------------------------
 # 6. Best-use tracks                                                               (anything in partner_tracks)
